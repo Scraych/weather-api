@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  weather-api:
+    build: .
+    ports:
+      - "${PORT:-8000}:${PORT:-8000}"
+    environment:
+      - VERSION=${VERSION:-0.1.0}
+      - PORT=${PORT:-8000}
+      - API_KEY=${API_KEY} #вставь_свой_ключ_в_.env
+    restart: unless-stopped

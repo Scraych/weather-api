@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.env
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+
+# Git & OS
+.git/
+.gitignore
+.DS_Store
+Thumbs.db
+
+# Локальные Docker-конфиги (не нужны при сборке)
+docker-compose.override.yml
+.docker/
